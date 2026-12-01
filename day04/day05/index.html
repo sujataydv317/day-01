@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portfolio</title>
+    <style>
+        *{
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        .nav{
+            background-color: rgb(7, 7, 48); 
+            color : white;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 0;
+    
+        }
+        .nav a {
+            color:white;
+            text-decoration:none;
+            padding: 10px 8px;
+            display: inline-block;
+
+        }
+
+         .nav a:hover {
+            background-color:rgb(56,56,142);
+         }
+         .nav button {
+            border: none;
+            background-color:rgb(255, 255, 255);
+            padding: 4px 16px;
+            border-radius: 4px;
+            cursor; pointer;
+            border; 1px solid black;
+            font-size: 16px;
+         }
+         .hero{
+            background-color:rgb(177, 112, 112);
+            color:white;
+            height:400px;
+            display:flex;
+            justify-content: center;
+            align-items:center;
+            flex-direction:column;
+            padding: 8px 80px;
+            gap: 16px;
+         }
+         .image{
+            height:150px;
+            width:100px;
+            background-color: brown;
+            padding:4px;
+            border-radius: 20;
+            width:100px;
+            overflow:hidden;
+         }
+         .hero.tittle{
+            font-size: 20px;
+            font-weight: bold;
+         }
+         .hero button:hover{
+            background-color: rgb(56,56,142);
+            border:1px solid white;
+            color: white;
+         }
+        
+
+    </style>
+</head>
+<body>
+    <div class="nav">
+        <div class="imgBox">Sujata</div>
+        <div class="navItem">
+            <a href="">Home</a>
+            <a href="">About</a>
+            <a href="">Services</a>
+            <a href="">Contact</a>
+        </div>
+        <button>Contact</button>
+    </div>
+     <div class="hero">
+        <div class="image">
+      <img src="c:\Users\WINDOWS 11\OneDrive\Desktop\SUJU\WhatsApp Image 2026-08-05 at 20.12.18.jpeg" alt width="100">
+        </div>
+      <p class="tittle">Sujata kumari yadav</p>
+        <p class="desc">I am a BIT student.I am interseted in computers,programming, and technology.I want to develop my technical skills,learn new technologies, and build a sucessful career in the IT field.</p>
+       <button>Hire me</button>
+    </div>
+
+</body>
+</html>
