@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>sign up page</title>
+    <style>
+        *{
+            margin: 0%;
+        padding: 0%;
+        box-sizing: border-box;
+        font-family: Arial,  sans-serif;
+        }
+
+        body{
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+
+        }
+        .box {
+            
+            
+            /* padding: 10px; */
+            background-color: red;
+            height: 600px;
+            width: 800px;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            overflow: hidden;
+            box-shadow: 0 10px 30px rgba(0,0,0,0,2);
+         
+
+        }
+        .Left{
+            background-color: rgb(148, 148, 204);
+            width: 400px;
+            height: 600px;
+            align-items: center;
+            font-size:medium;
+            font-weight: bold;
+            padding: 80px 60px;
+            align-items: center;
+            display: flex;
+            text-align: center;
+           flex-direction: column;
+
+        }
+        .Right{
+            background-color: rgb(20, 101, 121);
+            width: 400px;
+            height: 600px;
+            flex:1;
+            
+            display: flex;
+            flex-direction: column;
+            align-items:center;
+            justify-content: center;
+            
+        }
+        button{
+            
+            width: 100px;
+            height: 50px;
+            font-size: large;
+            border-radius: 200px;
+            background-color:pink;
+        }
+        .signinh1{
+            font-size: 32px;
+            margin-top: 30px;
+            color: black;
+    
+
+        }
+        .suju{
+            margin-bottom: 30px;
+        }
+        .form{
+            width: 100%;
+            padding: 18px;
+            margin-bottom: 25px;
+            border: none;
+            outline: none;
+            background: #eee;
+            font-size: 25px;
+        }
+        .forgot{
+            display: block;
+            margin: 25px;
+            text-decoration: none;
+            color:#131212
+        }
+        .suju a{
+            display:inline-flex;
+            justify-content: center;
+            align-items: center;
+            width: 55px;
+            height: 55px;
+            border: 1px solid #ddd;
+            border-radius: 50%;
+            margin: 0 8px;
+            text-decoration: none;
+            color: #a12121;
+            font-weight: bold;
+        }
+        button:hover{
+            opacity: 0.8;
+        }
+        .signin P{
+            color: #131212;
+            margin-bottom: 15px;
+
+        }
+
+    </style>
+</head>
+<body>
+     <div class="box ">
+        <div class="Left">
+            <h1>SIGN IN</h1>
+            <div class="suju">
+                <a href="#">f</a>
+                <a href="#">G+</a>
+                <a href="#">in</a>
+            </div>
+            <p>or use your account</p>
+            <form>
+                <input type="email"placeholder="Email"required><br>
+                <input type="password"placeholder="Password"required>
+                <a href="#" class="forgot"> forgot your password</a>
+                <button> SIGN IN </button>
+            </form>
+
+        </div>  
+    
+        <div class="Right">
+            <h1>Hello Friends!</h1>
+            <p>Enter your personal details and start ur journey with us</p>
+    <button> sign in </button>
+        </div>
+        
+
+    </div>
+</body>
+</html>
